@@ -1732,7 +1732,7 @@ const modeCard = k => {
     <span class="swatch"></span><span class="blob"></span>
     <span class="name">${m.name}</span>
     <span class="pitch">${m.pitch}</span>
-    <span class="meta"><span class="pill">${spanOf(k)}</span><span class="pill">${L(`${SONGS[k].length} songs`, `${SONGS[k].length}곡`)}</span><span class="pill">${L(`1+ players`, `1명 이상`)}</span></span>
+    <span class="meta"><span class="pill">${spanOf(k)}</span><span class="pill">${L(`${SONGS[k].length} songs`, `${SONGS[k].length}곡`)}</span><span class="pill">${L(`1+ players · versus, teams or co-op`, `1명 이상 · 대결, 팀전 또는 협동`)}</span></span>
   </button>`;
 };
 const rulesBlock = () => `<ol class="rules">${RULES().map(r => `<li><span>${r}</span></li>`).join("")}</ol>`;
