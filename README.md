@@ -14,6 +14,9 @@ Play it three ways:
 
 You can narrow either playlist to certain eras. Short rules show before you start, and the **?** button brings them back mid-game.
 
+## English and Korean
+Tap **EN / 한국어** to switch. Rules and buttons change, and Korean songs and artists show their Korean names. American songs keep their English titles. The choice is saved in the browser and shared with the other games on the same site. `?lang=ko` or `?lang=en` in the address overrides it, and a first visit follows the phone's language.
+
 ## Two ways to play
 - **One phone:** the phone plays the music and gets passed around. Flip it face down to start the song, so nobody sees the title. After that, the player taps **Place it**.
 - **Rooms:** the host taps *Start a room* and shares the 4-letter code or invite link. The host's phone plays the music. Everyone else places songs on their own phone and watches the others place theirs live. Rooms are peer-to-peer (WebRTC via [PeerJS](https://peerjs.com/)), so there's no server to run. Anyone who drops can rejoin.
